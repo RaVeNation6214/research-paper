@@ -1,0 +1,62 @@
+{
+  "paper": "Securing e-governance against shadow attacks with blockchain technology",
+  "doi": "10.1038/s41598-025-26326-0",
+  "run_timestamp": "2026-04-22T12:08:34Z",
+  "results": {
+    "confusion_matrix": {
+      "TP": 930,
+      "TN": 70,
+      "FP": 0,
+      "FN": 0,
+      "total": 1000
+    },
+    "accuracy_pct": 100.0,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0,
+    "f1_score_pct": 100.0,
+    "shadow_detection": {
+      "correctly_blocked": 194,
+      "missed": 0,
+      "detection_rate_pct": 100.0
+    },
+    "block_creation_ms": {
+      "avg": 1.136,
+      "min": 1.053,
+      "max": 1.167,
+      "values": [
+        1.167,
+        1.053,
+        1.163,
+        1.161
+      ]
+    },
+    "cloud_storage_ms": {
+      "avg": 0.726,
+      "min": 0.714,
+      "max": 0.749,
+      "values": [
+        0.714,
+        0.721,
+        0.749,
+        0.72
+      ]
+    },
+    "gas_consumption": {
+      "avg_registration": 110681,
+      "avg_all": 79944.0,
+      "std": 8701.0,
+      "min": 60012,
+      "max": 115601
+    },
+    "throughput_tps": {
+      "avg": 103.63,
+      "min": 89.08,
+      "max": 200.0
+    },
+    "error_rate_pct": 7.0,
+    "scalability": {
+      "mitm_detection_normal_pct": 100.0,
+      "mitm_detection_peak_pct": 100.0
+    }
+  }
+}

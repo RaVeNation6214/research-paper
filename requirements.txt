@@ -1,0 +1,9 @@
+# Core dependencies
+pdfplumber>=0.10.0
+web3>=6.0.0
+
+# Solidity compiler (for on-chain deployment)
+py-solc-x>=2.0.0
+
+# Standard library only below — listed for documentation
+# hashlib, json, os, time, statistics — built-in
